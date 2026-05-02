@@ -1,0 +1,36 @@
+section {
+    background-color: #9CAF88;
+    padding: 10px;
+}
+main {
+    background-color: #fff;
+}
+h2{
+    padding-left: 40px;
+    color: #73401C;
+}
+h2 span{
+    color: #815637;
+}
+h3{
+    color: #73401C;
+    padding-left: 40px;
+}
+
+ p{
+     font-size: 1.25rem;
+    padding-inline: 75px;
+}
+footer p{
+     font-size: 1.25rem;
+    padding-inline: 75px;
+}
+ul{
+    color: #73401C;
+    font-size: 1.75rem;
+    list-style: none;
+}
+ul span{
+color: black;
+font-size: 1.5rem;
+}

@@ -1,0 +1,29 @@
+h2{
+    font-size: 3rem;
+    color: #73401C;
+    margin-inline: 45%;
+}
+section{
+    display: flex;
+    flex-flow: row wrap;
+}
+section img{
+
+    flex: 1 1 33%;
+    max-width: 30%;
+    min-width: 30%;
+    border: 15px solid #fff;
+    padding: 15px;
+    background-color: #73401C;
+}
+h3{
+    color: #73401C;
+}
+section h3{
+padding-left: 220px;
+display: grid;
+grid-template-columns: 4fr 4fr 4fr;
+grid-template-rows: auto;
+grid-template-areas: 
+"h3 h3 h3";  
+}
